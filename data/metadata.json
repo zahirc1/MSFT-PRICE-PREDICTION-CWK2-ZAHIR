@@ -1,0 +1,17 @@
+{
+  "source": "Yahoo Finance via yfinance",
+  "ticker": "MSFT",
+  "start": "2021-01-01",
+  "end_exclusive": "2026-01-01",
+  "price_field": "Adj Close",
+  "extracted_utc": "2026-12-30T14:16:19+00:00",
+  "versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "yfinance": "0.2.66",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "sklearn": "1.6.1",
+    "python": "3.13.18"
+  }
+}
