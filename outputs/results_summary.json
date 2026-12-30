@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "source": "Yahoo Finance via yfinance",
+    "ticker": "MSFT",
+    "start": "2021-01-01",
+    "end_exclusive": "2026-01-01",
+    "price_field": "Adj Close",
+    "extracted_utc": "2026-12-30T14:16:19+00:00",
+    "versions": {
+      "pandas": "2.2.3",
+      "numpy": "2.4.6",
+      "yfinance": "0.2.66",
+      "matplotlib": "3.10.0",
+      "seaborn": "0.13.2",
+      "sklearn": "1.6.1",
+      "python": "3.13.18"
+    }
+  },
+  "rows_raw": 1255,
+  "rows_model": 1205,
+  "train": [
+    "2021-03-16",
+    "2024-12-30",
+    955
+  ],
+  "test": [
+    "2025-01-02",
+    "2025-12-30",
+    249
+  ],
+  "removed_boundary": [
+    "2024-12-31"
+  ],
+  "yearly": {
+    "First price": {
+      "2021": 207.1652,
+      "2022": 321.2359,
+      "2023": 232.0623,
+      "2024": 362.4178,
+      "2025": 412.0993
+    },
+    "Last price": {
+      "2021": 322.7426,
+      "2022": 232.2948,
+      "2023": 367.4701,
+      "2024": 414.974,
+      "2025": 479.6446
+    },
+    "Return %": {
+      "2021": 55.79,
+      "2022": -27.6872,
+      "2023": 58.3498,
+      "2024": 14.5016,
+      "2025": 16.3906
+    },
+    "Annualised volatility %": {
+      "2021": 20.9321,
+      "2022": 35.3215,
+      "2023": 24.9601,
+      "2024": 20.0676,
+      "2025": 24.0342
+    }
+  },
+  "max_drawdown_pct": -37.14848568574644,
+  "lr_equation": {
+    "alpha": 4.291754859568243,
+    "beta_MA20": 1.2519662893802528,
+    "beta_MA50": -0.2609674306497845
+  },
+  "rf_best_params": {
+    "max_depth": "8",
+    "max_features": "1.0",
+    "min_samples_leaf": "5"
+  },
+  "rf_cv_mae": 18.76412746435131,
+  "rf_importance": {
+    "EMA20": 0.8222,
+    "MA20": 0.1537,
+    "RSI14": 0.0152,
+    "MA50": 0.0089
+  },
+  "comparison": {
+    "MAE": {
+      "Naive (price today)": 4.478,
+      "Linear regression": 11.5079,
+      "Random forest": 42.1452,
+      "RF on MA20, MA50 only": 57.6454,
+      "LR on all four features": 5.8776
+    },
+    "RMSE": {
+      "Naive (price today)": 6.4832,
+      "Linear regression": 15.2047,
+      "Random forest": 51.1247,
+      "RF on MA20, MA50 only": 67.6881,
+      "LR on all four features": 8.1438
+    },
+    "R2": {
+      "Naive (price today)": 0.9835,
+      "Linear regression": 0.9094,
+      "Random forest": -0.0242,
+      "RF on MA20, MA50 only": -0.7954,
+      "LR on all four features": 0.974
+    },
+    "Mean error (bias)": {
+      "Naive (price today)": -0.2713,
+      "Linear regression": -0.9886,
+      "Random forest": -35.1298,
+      "RF on MA20, MA50 only": -44.6241,
+      "LR on all four features": -0.4879
+    }
+  },
+  "train_max_target": 458.5748291015625,
+  "test_targets_above_train_max": 145
+}
